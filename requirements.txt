@@ -1,0 +1,11 @@
+# Python 3.12.  Recreate the build environment with:
+#   uv venv --python 3.12 .venv
+#   uv pip install --python .venv\Scripts\python.exe -r requirements.txt
+faster-whisper==1.2.1
+ctranslate2==4.9.0
+PyAudioWPatch
+soxr
+numpy
+nvidia-cublas-cu12      # the only NVIDIA library ctranslate2 4.9 needs (no cuDNN)
+PySide6-Essentials
+pyinstaller
